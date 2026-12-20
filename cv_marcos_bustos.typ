@@ -16,7 +16,7 @@
 
 #section[Objetivo Profesional]
 #descript[
-Desarrollador Backend especializado en Python (FastAPI/Flask) y arquitecturas asincrónicas. Orientado al diseño de APIs escalables, optimización de consultas en bases de datos relacionales (PostgreSQL) y despliegue en entornos Linux. Busco integrarme a un equipo de producto para aportar en la construcción de servicios robustos, limpios y de alta disponibilidad.
+Desarrollador backend (Python) con experiencia en seguridad e infraestructura cloud. Enfocado en construir y operar sistemas en producción confiables, seguros y automatizados.
 ]
 
 #sectionsep
@@ -24,16 +24,40 @@ Desarrollador Backend especializado en Python (FastAPI/Flask) y arquitecturas as
 #section("Experiencia")
 
 #job(
+  position: "Security Engineer",
+  institution: [Shinkansen],
+  location: "Remoto",
+  date: "Dic 2026 - Actualidad",
+  description: [
+    - Desarrollo y operación de un sistema de monitoreo de seguridad automatizado con IA para la infraestructura cloud (GCP, Cloudflare), con alertas y respuesta automática ante amenazas.
+    - Respuesta a incidentes de seguridad: análisis forense, contención y seguimiento.
+    - Hardening de infraestructura y aplicaciones, trazabilidad de accesos y revisión de código con foco en seguridad.
+  ],
+)
+
+#job(
+  position: "Support Engineer",
+  institution: [Shinkansen],
+  location: "Remoto",
+  date: "Oct 2026 - Dic 2026",
+  description: [
+    - Resolución de tickets técnicos de clientes B2B según los SLA establecidos.
+    - Diagnóstico de incidentes en integraciones API, flujos de pago y configuraciones de clientes.
+    - Corrección de bugs y mejoras en producción.
+  ],
+)
+
+#job(
   position: "Desarrollador Backend & Full Stack | Consultor Freelance",
   institution: [Múltiples Clientes y Agencias],
   location: "Remoto / Mar del Plata, ARG",
   date: "2024 - Actualidad",
   description: [
-    - *Beemore (Appi.ar):* Desarrollo full-stack de AppiarWeb, plataforma de gestión apícola en producción con React 19, TypeScript, Firebase (Auth, Firestore, Storage, Functions) y MUI. Integración con Cloudinary para gestión multimedia, refactorización de código legacy, optimización de performance y hardening de seguridad. Arquitectura offline-first para zonas sin conectividad estable. Desarrollo mobile con Flutter.
-    - *Sistema MozoPlus:* Creación de backend escalable con FastAPI y sincronización en tiempo real mediante WebSockets y PostgreSQL para entorno de alta demanda.
-    - *Bicicletería Amigorena:* Desarrollo de aplicación asincrónica en Python que procesó +5,000 mensajes mensuales (94.7% de éxito) e integración de lógica de negocio (atención 24/7).
-    - *Cliente Internacional (EE.UU.):* Desarrollo de web scrapers asincrónicos para extraer datos de +39 productos en 6 plataformas distintas, generando reportes automatizados.
-    - *Coaching Emocional:* Diseño de landing page y configuración de infraestructura en VPS Linux, reverse proxy y Cloudflare.
+    - *Beemore (Appi.ar):* Desarrollo full-stack de AppiarWeb, plataforma de gestión apícola en producción (React 19, TypeScript, Firebase, Flutter), con arquitectura offline-first y hardening de seguridad.
+    - *Sistema MozoPlus:* Backend con FastAPI, WebSockets y PostgreSQL para sincronización en tiempo real.
+    - *Bicicletería Amigorena:* Bot asincrónico en Python, +5,000 mensajes/mes (94.7% de éxito), 24/7.
+    - *Cliente Internacional (EE.UU.):* Scrapers asincrónicos de +39 productos en 6 plataformas con reportes.
+    - *Coaching Emocional:* Landing page e infraestructura en VPS Linux con reverse proxy y Cloudflare.
   ],
 )
 
@@ -48,8 +72,7 @@ Desarrollador Backend especializado en Python (FastAPI/Flask) y arquitecturas as
   date: "2025",
   description: [
     - Librería propia para automatización de WhatsApp Web basada en Playwright y Python.
-    - Manejo asincrónico y persistencia de sesión 24/7 en servidores Linux.
-    - Sistema dinámico basado en XPath, resiliente a cambios de UI.
+    - Manejo asincrónico, sesión persistente 24/7 en Linux y selectores XPath resilientes a cambios de UI.
   ],
 )
 
@@ -74,7 +97,7 @@ Desarrollador Backend especializado en Python (FastAPI/Flask) y arquitecturas as
 
 #oneline-title-item(
   title: "Infraestructura",
-  content: [Linux (SysAdmin), Cloudflare, VPS, Nginx],
+  content: [Linux (SysAdmin), GCP, Terraform, Cloudflare, VPS, Nginx],
 )
 
 #oneline-title-item(
